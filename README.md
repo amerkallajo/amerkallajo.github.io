@@ -19,3 +19,5 @@ The existing German Human API profile remains at /de/.
 Public contact details were updated across the portfolio and its metadata in [`b085f2e`](https://github.com/amerkallajo/amerkallajo-portfolio/commit/b085f2e86086f61abcf83c8af0a47838c14e5e20).
 
 The multilingual homepage now highlights two project examples and a direct project inquiry in [portfolio PR #19](https://github.com/amerkallajo/amerkallajo-portfolio/pull/19). Existing public URLs are unchanged.
+
+The home animation now uses Signal Terrain, a short 3D terrain reveal with no playback controls ([portfolio PR #20](https://github.com/amerkallajo/amerkallajo-portfolio/pull/20)).

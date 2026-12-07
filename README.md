@@ -15,3 +15,5 @@ Source release: [5229c8c](https://github.com/amerkallajo/amerkallajo-portfolio/c
 - English: https://amerkallajo.github.io/portfolio/en/
 
 The existing German Human API profile remains at /de/.
+
+Public contact details were updated across the portfolio and its metadata in [`b085f2e`](https://github.com/amerkallajo/amerkallajo-portfolio/commit/b085f2e86086f61abcf83c8af0a47838c14e5e20).

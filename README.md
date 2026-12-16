@@ -2,7 +2,7 @@
 
 [English](https://amerkallajo.github.io/portfolio/en/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [العربية](https://amerkallajo.github.io/)
 
-[Interactive demos](https://amerkallajo.github.io/portfolio/en/#demos) · [Brand identity and campaigns](https://amerkallajo.github.io/portfolio/en/product/?collection=campaigns) · [Afandi Group](https://amerkallajo.github.io/portfolio/en/case-studies/afandi-group/) · [Road Cost](https://amerkallajo.github.io/portfolio/en/case-studies/taxi-fuel/)
+[Luma Atelier 3D studio](https://amerkallajo.github.io/work/luma-atelier/?lang=en) · [Interactive demos](https://amerkallajo.github.io/portfolio/en/#demos) · [Brand identity and campaigns](https://amerkallajo.github.io/portfolio/en/product/?collection=campaigns) · [Afandi Group](https://amerkallajo.github.io/portfolio/en/case-studies/afandi-group/) · [Road Cost](https://amerkallajo.github.io/portfolio/en/case-studies/taxi-fuel/)
 
 [![Afandi Group architectural gallery](https://amerkallajo.github.io/images/studio/afandi-group.webp)](https://amerkallajo.github.io/portfolio/en/case-studies/afandi-group/)
 
@@ -14,6 +14,7 @@ The site rebuilds on pushes to `main` here and once a day. After a source-only c
 
 ## Release history
 
+- [Luma Atelier and the curated multilingual project index](https://github.com/amerkallajo/amerkallajo-portfolio/commit/479ebbba39bc805c678d3eb0e1675dfba3d60de5) featuring [Snowbell Café](https://amerkallajo.github.io/portfolio/en/#project-snowbell-cafe) and shareable project links
 - [SWARM pilot example](https://amerkallajo.github.io/portfolio/en/#project-swarm) from [the multilingual project index](https://github.com/amerkallajo/amerkallajo-portfolio/commit/da627156d7a2c51d6b6cfff3145e64b714eb2cfe)
 - [Project previews, shareable gallery selections and localized profiles](https://github.com/amerkallajo/amerkallajo-portfolio/commit/4f55a7c8b65d8103727d7beccb82132d1747af6f)
 - [Sculpture lighting and scroll effects](https://github.com/amerkallajo/amerkallajo-portfolio/pull/22)

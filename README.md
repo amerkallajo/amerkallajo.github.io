@@ -1,23 +1,23 @@
-# Amer Kallajo portfolio
+# Amer Kallajo · Portfolio
 
-The **Publish portfolio** workflow builds the `master` branch of [amerkallajo-portfolio](https://github.com/amerkallajo/amerkallajo-portfolio) and publishes it at [amerkallajo.github.io](https://amerkallajo.github.io/).
+[English](https://amerkallajo.github.io/portfolio/en/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [العربية](https://amerkallajo.github.io/)
+
+[Interactive demos](https://amerkallajo.github.io/portfolio/en/#demos) · [Brand identity and campaigns](https://amerkallajo.github.io/portfolio/en/product/?collection=campaigns) · [Afandi Group](https://amerkallajo.github.io/portfolio/en/case-studies/afandi-group/) · [Road Cost](https://amerkallajo.github.io/portfolio/en/case-studies/taxi-fuel/)
+
+[![Afandi Group architectural gallery](https://amerkallajo.github.io/images/studio/afandi-group.webp)](https://amerkallajo.github.io/portfolio/en/case-studies/afandi-group/)
+
+## Publishing
+
+The [Publish portfolio workflow](.github/workflows/publish.yml) builds the `master` branch of [amerkallajo-portfolio](https://github.com/amerkallajo/amerkallajo-portfolio) and deploys the static site to GitHub Pages. This repository handles deployment. To edit a page, start in the [source repository](https://github.com/amerkallajo/amerkallajo-portfolio). The [interactive demo builds](https://github.com/amerkallajo/work) publish separately under `/work/`.
+
+The site rebuilds on pushes to `main` here and once a day. After a source-only change, open [Actions](https://github.com/amerkallajo/amerkallajo.github.io/actions/workflows/publish.yml) and select **Run workflow**.
+
+## Release history
+
+- [Project previews, shareable gallery selections and localized profiles](https://github.com/amerkallajo/amerkallajo-portfolio/commit/4f55a7c8b65d8103727d7beccb82132d1747af6f)
+- [Sculpture lighting and scroll effects](https://github.com/amerkallajo/amerkallajo-portfolio/pull/22)
+- [Project inquiries](https://github.com/amerkallajo/amerkallajo-portfolio/pull/19)
+- [Public contact update](https://github.com/amerkallajo/amerkallajo-portfolio/commit/b085f2e86086f61abcf83c8af0a47838c14e5e20)
+- [Multilingual release](https://github.com/amerkallajo/amerkallajo-portfolio/commit/5229c8c23e97ee93ba47d6d63a77994a9dafef93)
 
 The December 2026 redesign was merged in [`cb8a7e3`](https://github.com/amerkallajo/amerkallajo-portfolio/commit/cb8a7e3e4163b3cfbb49363e6d264f2271e3d9b3). The first-load improvements are in [`7e2d489`](https://github.com/amerkallajo/amerkallajo-portfolio/commit/7e2d4893023a56f514c53d684ffd89cbbb2bd994). The previous production source is available on [backup/pre-portfolio-redesign-2026-12-02](https://github.com/amerkallajo/amerkallajo-portfolio/tree/backup/pre-portfolio-redesign-2026-12-02).
-
-The site rebuilds on pushes to this repository’s `main` branch and on a daily schedule. To build it after a source-only change, open **Actions**, choose **Publish portfolio**, and select **Run workflow**.
-
-## Multilingual portfolio
-
-Source release: [5229c8c](https://github.com/amerkallajo/amerkallajo-portfolio/commit/5229c8c23e97ee93ba47d6d63a77994a9dafef93).
-
-- Arabic: https://amerkallajo.github.io/
-- German: https://amerkallajo.github.io/portfolio/de/
-- English: https://amerkallajo.github.io/portfolio/en/
-
-The existing German Human API profile remains at /de/.
-
-Public contact details were updated across the portfolio and its metadata in [`b085f2e`](https://github.com/amerkallajo/amerkallajo-portfolio/commit/b085f2e86086f61abcf83c8af0a47838c14e5e20).
-
-The multilingual homepage now highlights two project examples and a direct project inquiry in [portfolio PR #19](https://github.com/amerkallajo/amerkallajo-portfolio/pull/19). Existing public URLs are unchanged.
-
-The home animation now uses Signal Terrain, a short 3D terrain reveal with no playback controls ([portfolio PR #20](https://github.com/amerkallajo/amerkallajo-portfolio/pull/20)).

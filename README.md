@@ -14,6 +14,7 @@ The site rebuilds on pushes to `main` here and once a day. After a source-only c
 
 ## Release history
 
+- [SWARM pilot example](https://amerkallajo.github.io/portfolio/en/#project-swarm) from [the multilingual project index](https://github.com/amerkallajo/amerkallajo-portfolio/commit/da627156d7a2c51d6b6cfff3145e64b714eb2cfe)
 - [Project previews, shareable gallery selections and localized profiles](https://github.com/amerkallajo/amerkallajo-portfolio/commit/4f55a7c8b65d8103727d7beccb82132d1747af6f)
 - [Sculpture lighting and scroll effects](https://github.com/amerkallajo/amerkallajo-portfolio/pull/22)
 - [Project inquiries](https://github.com/amerkallajo/amerkallajo-portfolio/pull/19)

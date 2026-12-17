@@ -13,6 +13,8 @@ The [Publish portfolio workflow](.github/workflows/publish.yml) builds the `mast
 The site rebuilds on pushes to `main` here and once a day. After a source-only change, open [Actions](https://github.com/amerkallajo/amerkallajo.github.io/actions/workflows/publish.yml) and select **Run workflow**.
 
 ## Release history
+- [Kraftwerk Automotive](https://amerkallajo.github.io/kraftwerk/?lang=de) · Independent identity, workwear and winter campaign · [English](https://amerkallajo.github.io/kraftwerk/?lang=en) · [العربية](https://amerkallajo.github.io/kraftwerk/?lang=ar) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/d0dec5f0b8ee8ef86691a8b9cb0c1a040120bc2e)
+
 - [Brutal Burger](https://amerkallajo.github.io/brutal-burger/?lang=de) · Independent identity, packaging, menu and launch campaign · [English](https://amerkallajo.github.io/brutal-burger/?lang=en) · [العربية](https://amerkallajo.github.io/brutal-burger/?lang=ar) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/f8edd89f1b868937ee6c2402391dbc650cf5cabe)
 
 - [Vantera Sola GT](https://amerkallajo.github.io/work/vantera/?lang=en) · [Configurator and range calculator](https://github.com/amerkallajo/work/commit/0fcac119daa03f6a0eb9d8e24e65b29a85fef35a) · [Case study](https://amerkallajo.github.io/portfolio/en/case-studies/vantera/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/case-studies/vantera/) · [العربية](https://amerkallajo.github.io/case-studies/vantera/) · [Portfolio revision](https://github.com/amerkallajo/amerkallajo-portfolio/commit/c1d61bb85ca61c732dea6437a925abdca2973466)

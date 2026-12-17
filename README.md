@@ -14,6 +14,7 @@ The site rebuilds on pushes to `main` here and once a day. After a source-only c
 
 ## Release history
 
+- [Independent hero motion and continuously scrolling services in English, German and Arabic](https://github.com/amerkallajo/amerkallajo-portfolio/commit/242223b0f4be688a5b64e0399d6ef1a45e14ab7e)
 - [Rillo beverage identity](https://amerkallajo.github.io/portfolio/en/product/?collection=campaigns#rillo) · [Portfolio integration](https://github.com/amerkallajo/amerkallajo-portfolio/commit/bf144b257c9069fdc52bb5545c1cc751a3a29758) · [Interactive artwork](https://github.com/amerkallajo/work/tree/main/rillo)
 - [Luma Atelier and the curated multilingual project index](https://github.com/amerkallajo/amerkallajo-portfolio/commit/479ebbba39bc805c678d3eb0e1675dfba3d60de5) featuring [Snowbell Café](https://amerkallajo.github.io/portfolio/en/#project-snowbell-cafe) and shareable project links
 - [SWARM pilot example](https://amerkallajo.github.io/portfolio/en/#project-swarm) from [the multilingual project index](https://github.com/amerkallajo/amerkallajo-portfolio/commit/da627156d7a2c51d6b6cfff3145e64b714eb2cfe)

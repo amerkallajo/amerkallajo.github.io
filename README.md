@@ -13,6 +13,8 @@ The [Publish portfolio workflow](.github/workflows/publish.yml) builds the `mast
 The site rebuilds on pushes to `main` here and once a day. After a source-only change, open [Actions](https://github.com/amerkallajo/amerkallajo.github.io/actions/workflows/publish.yml) and select **Run workflow**.
 
 ## Release history
+- [Business automation](https://amerkallajo.github.io/portfolio/en/#automation) · Interactive, independent samples for [lead routing](https://amerkallajo.github.io/automation/en/leads/), [order sync](https://amerkallajo.github.io/automation/en/orders/) and [invoice matching](https://amerkallajo.github.io/automation/en/invoices/) using fictional data and simulated integrations · [العربية](https://amerkallajo.github.io/#automation) · [Deutsch](https://amerkallajo.github.io/portfolio/de/#automation) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/ff9c8f96fce824988c3cada690ecc2716cdd5bda)
+
 - [Section-themed icon rain](https://amerkallajo.github.io/portfolio/en/) · 68 neon symbols across the portfolio, gallery and case studies with a shared pause control · [العربية](https://amerkallajo.github.io/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/0d03847c0781e64dbb66b47fbf2b9f2899213b8c)
 
 - [Neon icon rain and six floating 3D tools](https://amerkallajo.github.io/) · [English](https://amerkallajo.github.io/portfolio/en/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [Localized campaign previews](https://github.com/amerkallajo/amerkallajo-portfolio/commit/561a691) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/7718d64a7b33e4f4b2bb62309b6875e1cef175d4)

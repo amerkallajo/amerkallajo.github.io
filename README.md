@@ -13,6 +13,8 @@ The [Publish portfolio workflow](.github/workflows/publish.yml) builds the `mast
 The site rebuilds on pushes to `main` here and once a day. After a source-only change, open [Actions](https://github.com/amerkallajo/amerkallajo.github.io/actions/workflows/publish.yml) and select **Run workflow**.
 
 ## Release history
+- [Section-themed icon rain](https://amerkallajo.github.io/portfolio/en/) · 68 neon symbols across the portfolio, gallery and case studies with a shared pause control · [العربية](https://amerkallajo.github.io/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/0d03847c0781e64dbb66b47fbf2b9f2899213b8c)
+
 - [Neon icon rain and six floating 3D tools](https://amerkallajo.github.io/) · [English](https://amerkallajo.github.io/portfolio/en/) · [Deutsch](https://amerkallajo.github.io/portfolio/de/) · [Localized campaign previews](https://github.com/amerkallajo/amerkallajo-portfolio/commit/561a691) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/7718d64a7b33e4f4b2bb62309b6875e1cef175d4)
 
 - [FC Adler](https://amerkallajo.github.io/fc-adler/?lang=de) · Independent club identity, custom shirt and matchday campaign · [English](https://amerkallajo.github.io/fc-adler/?lang=en) · [العربية](https://amerkallajo.github.io/fc-adler/?lang=ar) · [Portfolio source](https://github.com/amerkallajo/amerkallajo-portfolio/commit/4400b66f5b3f6248dd9b82864432555d03ac7750)
